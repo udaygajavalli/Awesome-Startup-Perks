@@ -51,6 +51,7 @@ This repo focuses on live, practical programs that help early-stage teams build 
 - **Supabase for Startups** – Postgres + auth + storage credits for startups choosing Supabase as their backend.  
 - **Overloop CLI** – AI-powered outbound engine for startups. Source prospects from 450M+ contacts, launch email + LinkedIn campaigns, and manage conversations from the terminal. JSON output, agent‑native. Plans from \$69/mo.  
 - **Signals CLI** – Intent signal monitoring CLI for startups. Track LinkedIn engagers, keyword posters, job changers, and funding events with JSON output for agent pipelines.  
+- **Truto for Startups** – AI agent and B2B SaaS startups in a recognized accelerator (YC, Techstars or other) with under $10M raised get $10,000 in Truto credits for 6 months. Credits pay for the Pro add-on and API calls for MCP servers, pass-through APIs and unified APIs. [Details](https://truto.one/startups)
 
 ---
 
